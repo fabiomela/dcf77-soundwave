@@ -93,11 +93,11 @@ public class Dcf77MinuteBasedTimeSignalSignalRenderer implements MinuteBasedTime
   public ZonedDateTime getZonedTimeDateNow(final DstDetection dstDetection) {
     switch (dstDetection) {
       case DST_AUTODETECT:
-        return ZonedDateTime.now(Dcf77Record.ZONE_BERLIN);
+        return com.igormaznitsa.soundtime.TimeUtils.now(Dcf77Record.ZONE_BERLIN);
       case DST_FORCE_ON:
-        return ZonedDateTime.now(Dcf77Record.ZONE_FIXED_CEST);
+        return com.igormaznitsa.soundtime.TimeUtils.now(Dcf77Record.ZONE_FIXED_CEST);
       case DST_FORCE_OFF:
-        return ZonedDateTime.now(Dcf77Record.ZONE_FIXED_CET);
+        return com.igormaznitsa.soundtime.TimeUtils.now(Dcf77Record.ZONE_FIXED_CET);
       default:
         throw new Error("Unknown dst detection: " + dstDetection);
     }

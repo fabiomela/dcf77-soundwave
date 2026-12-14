@@ -83,7 +83,7 @@ public class WwvbMinuteBasedTimeSignalSignalRenderer implements MinuteBasedTimeS
 
   @Override
   public ZonedDateTime getZonedTimeDateNow(final DstDetection dstDetection) {
-    return ZonedDateTime.now(this.getStandardSignalZoneId());
+    return com.igormaznitsa.soundtime.TimeUtils.now(this.getStandardSignalZoneId());
   }
 
   @Override

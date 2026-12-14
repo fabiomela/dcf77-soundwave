@@ -106,7 +106,7 @@ public class JjyMinuteBasedTimeSignalSignalRenderer implements MinuteBasedTimeSi
 
   @Override
   public ZonedDateTime getZonedTimeDateNow(final DstDetection dstDetection) {
-    return ZonedDateTime.now(this.getStandardSignalZoneId());
+    return com.igormaznitsa.soundtime.TimeUtils.now(this.getStandardSignalZoneId());
   }
 
   @Override
